@@ -7,3 +7,5 @@
 [Fist](Fist)
 
 [Chainsaw](Chainsaw)
+
+[Knife](Knife)
