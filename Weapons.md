@@ -3,6 +3,8 @@
 ## Ranged weapons
 [Silvereye](Silvereye)
 
+[Sniper](Sniper)
+
 ## Melee weapons
 [Fist](Fist)
 
