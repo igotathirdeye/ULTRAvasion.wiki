@@ -1,6 +1,6 @@
-# Death Note
+# Bomb Note
 
-only time where i actually meant the anime reference.
+death note weapon bro
 
 Has a 10-second cooldown, and drains 200 style points on use.
 
