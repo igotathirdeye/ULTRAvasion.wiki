@@ -5,7 +5,7 @@
 
 [Sniper](Sniper)
 
-[Death Note](Death-Note)
+[Bomb Note](Bomb-Note)
 
 ## Melee weapons
 [Fist](Fist)
