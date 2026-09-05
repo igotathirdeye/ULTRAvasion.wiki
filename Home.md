@@ -10,3 +10,5 @@ It is held together by duct tape (especially the dash code) but it works so... y
 Inspired by ULTRAKILL, Combat Initiation (a game on Roblox), and Devil May Cry.
 
 [Weapons](Weapons)
+
+[Heals](Heals)
