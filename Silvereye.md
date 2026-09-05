@@ -1,6 +1,6 @@
 # Silvereye
 The default gun.
-Medium damage, infinite range, and medium cooldown.
+Deals 4 damage, infinite range, and medium cooldown.
 
 Not the best, but not the worst.
 
